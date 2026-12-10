@@ -1,6 +1,6 @@
 # Restore Hub: Express webhooks quickstart
 
-[![CI](https://github.com/{{GH_ORG}}/restorehub-express-webhooks-quickstart/actions/workflows/ci.yml/badge.svg)](https://github.com/{{GH_ORG}}/restorehub-express-webhooks-quickstart/actions/workflows/ci.yml)
+[![CI](https://github.com/restorehub-dev/restorehub-express-webhooks-quickstart/actions/workflows/ci.yml/badge.svg)](https://github.com/restorehub-dev/restorehub-express-webhooks-quickstart/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Receive signed [Restore Hub](https://restorehub.net) widget webhooks in Express 5: verify
